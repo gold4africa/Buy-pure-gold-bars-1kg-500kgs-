@@ -21,7 +21,6 @@ https://www.gold4africa.com/
 Open a gold IRA in Los Angeles – tax‑deferred gold investment. Top custodians, California gold IRA rules, contribution limits 2025. Step‑by‑step guide for LA investors.
 
 
-
 Los Angeles retirement savers are turning to gold IRAs as a hedge against California’s high taxes and inflation. Self‑directed IRAs allow physical gold, gold ETFs, and gold mining stocks inside a tax‑sheltered account.
 
 💎 High-Quality Gold Bars & Natural Nuggets
